@@ -4,10 +4,10 @@
 set -e
 
 # Remove existing app directory
-rm -rf dist
+# rm -rf dist
 
 # Build new app directory
-npm run build
+# npm run build
 cd dist
 
 # Init new git repository and commit to gh-pages branch
